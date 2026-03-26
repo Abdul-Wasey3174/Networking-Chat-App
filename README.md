@@ -98,8 +98,3 @@ BSD Internet-domain **TCP sockets** (`AF_INET`, `SOCK_STREAM`) — as specified 
 
 ---
 
-## Course Info
-
-**Course:** Operating Systems  
-**Assignment:** Programming Assignment 4  
-**Source:** *Operating Systems*, Third Edition, Gary Nutt, 2004
